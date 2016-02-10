@@ -1,34 +1,22 @@
-## Xiaotao's Comments
+## Xiaotao's Comments  
 ### Discussion point
-* days of missing data should count as 0 or NULL
-
->I copy the assignment instruction here below for comparison. 
->doesn't format perfectly for the wiki
-
-### Loading and preprocessing the data
-Show any code that is needed to
-
-1. Load the data (i.e. `read.csv()`)
-
-2. Process/transform the data (if necessary) into a format suitable for your analysis
-
->it is very cool to translate intervals into real time
-
-### What is mean total number of steps taken per day?
-
-For this part of the assignment, you can ignore the missing values in
-the dataset.
-
-1. Make a histogram of the total number of steps taken each day
-
-> it is not the histogram the instruction is looking for, 
-> but the graph is rather informative for those days that missing data
-
-2. Calculate and report the **mean** and **median** total number of steps taken per day
-
-> i would use a non-scientific value here
-
-### What is the average daily activity pattern?
+* days of missing data should count as 0 or NULL  
+>I copy the assignment instruction here below for comparison.  
+>doesn't format perfectly for the wiki  
+>I think we should follow course review instruction for our review purpose  
+### Loading and preprocessing the data  
+Show any code that is needed to  
+1. Load the data (i.e. `read.csv()`)  
+2. Process/transform the data (if necessary) into a format suitable for your analysis  
+>it is very cool to translate intervals into real time  
+### What is mean total number of steps taken per day?  
+For this part of the assignment, you can ignore the missing values in the dataset.  
+1. Make a histogram of the total number of steps taken each day  
+> it is not the histogram the instruction is looking for,   
+> but the graph is rather informative for those days that missing data  
+2. Calculate and report the **mean** and **median** total number of steps taken per day  
+> i would use a non-scientific value here  
+### What is the average daily activity pattern?  
 
 1. Make a time series plot (i.e. `type = "l"`) of the 5-minute interval (x-axis) and the average number of steps taken, averaged across all days (y-axis)
 
