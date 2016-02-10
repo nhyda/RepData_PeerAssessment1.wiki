@@ -65,6 +65,10 @@ the dataset with the filled-in missing values for this part.
 >i think you have already converted interval to time of day and use them as label before. 
 >should be easier reuse those by joining the data frame. 
 
+>I figure out how remove the unwanted legend, by adding the following after geom_point
+>scale_size_continuous(guide=F)+  
+>scale_alpha_continuous(guide=F)+
+
 **Your plot will look different from the one above** because you will
 be using the activity monitor data. Note that the above plot was made
 using the lattice system but you can make the same version of the plot
