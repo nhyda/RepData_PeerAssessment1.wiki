@@ -4,6 +4,7 @@
 >I copy the assignment instruction here below for comparison.  
 >doesn't format perfectly for the wiki  
 >I think we should follow course review instruction for our review purpose  
+
 ### Loading and preprocessing the data  
 Show any code that is needed to  
 1. Load the data (i.e. `read.csv()`)  
