@@ -23,6 +23,7 @@ For this part of the assignment, you can ignore the missing values in the datase
 ### What is the average daily activity pattern?  
 1. Make a time series plot (i.e. `type = "l"`) of the 5-minute interval (x-axis) and the average number of steps taken, averaged across all days (y-axis)    
 2. Which 5-minute interval, on average across all the days in the dataset, contains the maximum number of steps?
+
 > the real time annotation and color looks great  
 > In you label, you are using the wrong interval number, interval 835 shouldn't be 8:35am  
 > it is also very interested to see a steps hike between 15:30 and 16:00, afternoon tea?  
