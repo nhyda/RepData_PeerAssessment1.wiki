@@ -60,9 +60,10 @@ the dataset with the filled-in missing values for this part.
 
 1. Make a panel plot containing a time series plot (i.e. `type = "l"`) of the 5-minute interval (x-axis) and the average number of steps taken, averaged across all weekday days or weekend days (y-axis). The plot should look something like the following, which was created using **simulated data**:
 
->the instruction require a two panel plot
->it is a little hard to distinguish weekend and weekdays when they are overlap in color
->i think you have already covered interval to realtime and use hour as label before. might be able to use that for hourly marker. 
+>the instruction require a two panel plot  
+>it is a little hard to distinguish weekend and weekdays when they are overlapping in color  
+>i think you have already converted interval to time of day and use them as label before. 
+>should be easier reuse those by joining the data frame. 
 
 **Your plot will look different from the one above** because you will
 be using the activity monitor data. Note that the above plot was made
