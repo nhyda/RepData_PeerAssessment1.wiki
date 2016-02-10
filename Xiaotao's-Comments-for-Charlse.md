@@ -10,6 +10,7 @@ Show any code that is needed to
 1. Load the data (i.e. `read.csv()`)  
 2. Process/transform the data (if necessary) into a format suitable for your analysis  
 >it is very cool to translate intervals into real time  
+
 ### What is mean total number of steps taken per day?  
 For this part of the assignment, you can ignore the missing values in the dataset.  
 1. Make a histogram of the total number of steps taken each day  
