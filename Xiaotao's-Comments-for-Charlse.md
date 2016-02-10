@@ -1,6 +1,7 @@
 ## Xiaotao's Comments  
 ### Discussion point
 * days of missing data should count as 0 or NULL  
+
 >I copy the assignment instruction here below for comparison.  
 >doesn't format perfectly for the wiki  
 >I think we should follow course review instruction for our review purpose  
