@@ -38,16 +38,17 @@ bias into some calculations or summaries of the data.
 
 2. Devise a strategy for filling in all of the missing values in the dataset. The strategy does not need to be sophisticated. For example, you could use the mean/median for that day, or the mean for that 5-minute interval, etc.
 
->it is definitely better approach to separate weekend and weekday 
->I prefer make a data frame/matrix with interval as row, weekend and weekday as column, much easier to debug and code
+>it is definitely better approach to separate weekend and weekday  
+>I would make a data frame/matrix instead of hash  
+>with interval as row, weekend and weekday as column, much easier to debug and code
 
-3. Create a new dataset that is equal to the original dataset but with the missing data filled in.
+3.Create a new dataset that is equal to the original dataset but with the missing data filled in.  
+4.Make a histogram of the total number of steps taken each day and Calculate and report the **mean** and **median** total number of steps taken per day. Do these values differ from the estimates from the first part of the assignment? What is the impact of imputing missing data on the estimates of the total daily number of steps?
 
-4. Make a histogram of the total number of steps taken each day and Calculate and report the **mean** and **median** total number of steps taken per day. Do these values differ from the estimates from the first part of the assignment? What is the impact of imputing missing data on the estimates of the total daily number of steps?
-
->again, bar plot for each day here instead of histogram
->have a hard time to understand the graph "specific changes due to imputation"
->it almost impossible to understand it without looking at the code
+>again, bar plot for each day here instead of histogram  
+>have a hard time to understand the graph "specific changes due to imputation"  
+>it almost impossible to understand it without looking at the code  
+>i think the smear of dots is very confusing
 
 ### Are there differences in activity patterns between weekdays and weekends?
 
