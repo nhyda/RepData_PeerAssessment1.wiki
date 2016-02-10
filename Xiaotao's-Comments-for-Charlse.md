@@ -16,7 +16,6 @@ For this part of the assignment, you can ignore the missing values in the datase
 1. Make a histogram of the total number of steps taken each day  
 > it is not the histogram the instruction is looking for,   
 > but the graph is rather informative for those days that missing data  
-
 2. Calculate and report the **mean** and **median** total number of steps taken per day  
 > i would use a non-scientific value here  
 
